@@ -1,0 +1,63 @@
+body{
+    background-color: white;
+}
+
+.Cachorro{
+    width: 190px;
+}
+
+.Titulo h1{
+    font-size: 50px;
+    text-align: center;
+}
+
+
+.paragrafo{
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.paragrafo p{
+    margin-left: 5px;
+}
+
+.div_tabela{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+}
+
+.tabela{
+    border-radius: 15px;
+}
+
+.tabela, tr, th{
+    align-items: center;
+    border: black 2px solid;
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+th a{
+    text-decoration: none;
+}
+
+.ImgCarro{
+    width: 300px;
+    
+}
+
+.Curiosidade{
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.Curiosidade h1, li{
+    text-align: center;
+   
+}
+
+.Curiosidade li{
+    font-size: 25px;
+}
